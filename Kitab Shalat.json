@@ -1,5 +1,7 @@
 {
     "kategori": "Kitab Shalat",
+    "range": "336-490",
+    "jumlah": 155,
     "hadits": [
         {
             "number": 336,
