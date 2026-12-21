@@ -1,5 +1,7 @@
 {
   "kategori": "Kitab Hukum Hudud",
+  "range": "6274-6353",
+  "jumlah": 79,
   "hadits": [
     {
       "number": 6274,
@@ -324,6 +326,18 @@
       "fr": "[Ibrahim bin Al Mundzir] m'a raconté, [Abu Dlamrah] nous a raconté, [Musa bin 'Uqbah] nous a raconté, d'après [Nafi'], que [Abdullah bin Umar], qu'Allah soit satisfait d'eux deux, a dit ; le Prophète, que la paix et les bénédictions d'Allah soient sur lui, a une fois coupé la main d'un voleur pour avoir volé un bouclier valant trois dirhams. Ce hadith a été renforcé par [Muhammad bin Ishaq], et [Al Laits] a dit ; [Nafi'] m'a raconté le prix de ce bouclier.",
       "de": "[Ibrahim bin Al Mundzir] hat mir erzählt, [Abu Dlamrah] hat uns erzählt, [Musa bin 'Uqbah] hat uns erzählt, von [Nafi'], dass [Abdullah bin Umar], Allah sei mit beiden zufrieden, sagte; der Prophet, Allahs Frieden und Segen seien auf ihm, schnitt einmal die Hand eines Diebes ab, weil er einen Schild im Wert von drei Dirham gestohlen hatte. Dieser Hadith wurde von [Muhammad bin Ishaq] gestärkt, und [Al Laits] sagte; [Nafi'] hat mir den Preis dieses Schildes erzählt.",
       "it": "[Ibrahim bin Al Mundzir] mi ha narrato, [Abu Dlamrah] ci ha narrato, [Musa bin 'Uqbah] ci ha narrato, da [Nafi'], che [Abdullah bin Umar], che Allah sia compiaciuto di entrambi, disse; il Profeta, la pace e le benedizioni di Allah siano su di lui, una volta tagliò la mano di un ladro per aver rubato uno scudo del valore di tre dirham. Questo hadith è stato rafforzato da [Muhammad bin Ishaq], e [Al Laits] disse; [Nafi'] mi ha narrato il prezzo di quello scudo."
+    },
+    {
+      "number": 6301,
+      "arab": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ حَدَّثَنَا عَبْدُ الْوَاحِدِ حَدَّثَنَا الْأَعْمَشُ قَالَ سَمِعْتُ أَبَا صَالِحٍ قَالَ سَمِعْتُ أَبَا هُرَيْرَةَ قَالَ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَعَنَ اللَّهُ السَّارِقَ يَسْرِقُ الْبَيْضَةَ فَتُقْطَعُ يَدُهُ وَيَسْرِقُ الْحَبْلَ فَتُقْطَعُ يَدُهُ",
+      "id": "Telah menceritakan kepada kami Musa bin Isma'il telah menceritakan kepada kami Abdul Wahid telah menceritakan kepada kami Al A'masy mengatakan; aku mendengar Abu Shalih berkata; aku mendengar Abu Hurairah menuturkan; Rasulullah shallallahu 'alaihi wasallam bersabda: \"Allah melaknat pencuri yang mencuri telor maka tangannya harus dipotong, dan mencuri tali maka tangannya harus dipotong.\"",
+      "en": "Musa bin Isma'il told us, Abdul Wahid told us, Al A'masy told us saying; I heard Abu Shalih say; I heard Abu Hurairah narrate; the Messenger of Allah shallallahu 'alaihi wasallam said: \"Allah curses the thief who steals an egg, so his hand must be cut off, and who steals a rope, so his hand must be cut off.\"",
+      "ja": "ムーサー・ビン・イスマーイールが私たちに伝え、アブドゥル・ワーヒドが私たちに伝え、アル・アアマシュが私たちに伝えて言った。私はアブー・サーリフが言うのを聞いた。私はアブー・フライラが語るのを聞いた。アッラーの使徒、彼にアッラーの祝福と平安あれ、は言った。「アッラーは、卵を盗んでその手を切断されるべき盗人を呪い、縄を盗んでその手を切断されるべき盗人を呪う。」",
+      "ko": "무사 빈 이스마일이 우리에게 전했고, 압둘 와히드가 우리에게 전했고, 알 아으마시가 우리에게 전하며 말하였다. 나는 아부 살리흐가 말하는 것을 들었다. 나는 아부 후라이라가 전하는 것을 들었다. 알라의 사도, 그에게 알라의 축복과 평화가 있기를, 께서 말씀하셨다. \"알라께서는 달걀을 훔쳐 그 손이 잘려야 하는 도둑을 저주하시고, 밧줄을 훔쳐 그 손이 잘려야 하는 도둑을 저주하신다.\"",
+      "zh": "穆萨·本·伊斯玛仪告诉我们，阿卜杜勒·瓦希德告诉我们，艾尔阿迈什告诉我们说；我听见阿布·萨利赫说；我听见阿布·胡莱拉讲述；安拉的使者，愿安拉赐福他并使他平安，说：“安拉诅咒偷鸡蛋而应被砍手的窃贼，也诅咒偷绳子而应被砍手的窃贼。”",
+      "fr": "Musa bin Isma'il nous a raconté, Abdul Wahid nous a raconté, Al A'masy nous a raconté en disant ; j'ai entendu Abu Shalih dire ; j'ai entendu Abu Hurairah rapporter ; le Messager d'Allah shallallahu 'alaihi wasallam a dit : « Allah maudit le voleur qui vole un œuf, alors sa main doit être coupée, et qui vole une corde, alors sa main doit être coupée. »",
+      "de": "Musa bin Isma'il erzählte uns, Abdul Wahid erzählte uns, Al A'masy erzählte uns und sagte; ich hörte Abu Shalih sagen; ich hörte Abu Hurairah berichten; der Gesandte Allahs shallallahu 'alaihi wasallam sagte: „Allah verflucht den Dieb, der ein Ei stiehlt, sodass seine Hand abgehauen werden muss, und der ein Seil stiehlt, sodass seine Hand abgehauen werden muss.“",
+      "it": "Musa bin Isma'il ci ha raccontato, Abdul Wahid ci ha raccontato, Al A'masy ci ha raccontato dicendo; ho sentito Abu Shalih dire; ho sentito Abu Hurairah riferire; il Messaggero di Allah shallallahu 'alaihi wasallam disse: \"Allah maledice il ladro che ruba un uovo, così la sua mano deve essere tagliata, e che ruba una corda, così la sua mano deve essere tagliata.\""
     },
     {
       "number": 6302,
